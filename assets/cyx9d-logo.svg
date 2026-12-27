@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" role="img">
+  <title>Cyx__9D</title>
+  <rect width="380" height="170" rx="8" fill="#04050f"/>
+
+  <path d="M24 53V39H38M102 39H116V53M116 117V131H102M38 131H24V117"
+        fill="none" stroke="#7eb3ff" stroke-width="1.5"/>
+  <rect x="30.5" y="45.5" width="80" height="80" rx="4"
+        fill="none" stroke="#1F51FF" stroke-width="1.5"/>
+
+  <g stroke="#1F51FF" stroke-width="1" opacity="0.4">
+    <line x1="50" y1="65"  x2="90" y2="65"/>
+    <line x1="50" y1="85"  x2="90" y2="85"/>
+    <line x1="50" y1="105" x2="90" y2="105"/>
+    <line x1="50" y1="65"  x2="50" y2="105"/>
+    <line x1="70" y1="65"  x2="70" y2="105"/>
+    <line x1="90" y1="65"  x2="90" y2="105"/>
+  </g>
+  <g fill="#1F51FF">
+    <circle cx="50" cy="65"  r="4.5"/><circle cx="70" cy="65"  r="4.5"/><circle cx="90" cy="65"  r="4.5"/>
+    <circle cx="50" cy="85"  r="4.5"/>                                  <circle cx="90" cy="85"  r="4.5"/>
+    <circle cx="50" cy="105" r="4.5"/><circle cx="70" cy="105" r="4.5"/><circle cx="90" cy="105" r="4.5"/>
+  </g>
+  <circle cx="70" cy="85" r="6.5" fill="#ccd8ff"/>
+
+  <text x="132" y="92" xml:space="preserve"
+        style="font-family:'Orbitron','Share Tech Mono',monospace;font-size:32px;font-weight:700;letter-spacing:1px">
+    <tspan fill="#ccd8ff">CYX</tspan><tspan fill="#1F51FF">__9D</tspan>
+  </text>
+  <text x="132" y="118" fill="#4a65cc"
+        style="font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px">
+    // 9 domains · one identity
+  </text>
+</svg>
