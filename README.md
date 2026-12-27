@@ -1,5 +1,7 @@
 <div align="center">
   || WELCOME || いらっしゃいませ！(Irasshaimase!) ||
+  
+  <img src="assets/banner.svg" alt="CyX__9D" width="100%">
 </div>
 
 ``` JSON
